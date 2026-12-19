@@ -1,0 +1,17 @@
+protein,uniprot,domain,start,end,evidence,evidence_url,range_basis,old_range
+MDM4,O15151,Nterminal,23,111,Direct overlapping p53 TAD1 complex,https://www.rcsb.org/structure/3DAB,3DAB DBREF canonical mapping,25-108
+HMGB1,P09429,Abox,2,84,TAD2 preferred; isolated TAD1 not detected in cited study,https://pubmed.ncbi.nlm.nih.gov/23063560/,2LY4 DBREF canonical mapping,5-82
+MUL1,Q969V5,RING,297,352,Mainly TAD2 39-57,https://pubmed.ncbi.nlm.nih.gov/31235254/,6K2K DBREF canonical mapping,8-291
+RPA70,P27694,RPA70N,1,120,TAD2 37-57,https://www.rcsb.org/structure/2B29,Published construct,441-611
+S100A4,P26447,monomer,1,101,TAD1 and TAD2; both needed for high affinity,https://pubmed.ncbi.nlm.nih.gov/19819244/,Full small EF-hand protein; calcium and dimer caveat,2-46
+S100B,P04271,monomer,1,92,TAD1 and TAD2; both needed for high affinity,https://pubmed.ncbi.nlm.nih.gov/19819244/,Full small EF-hand protein; calcium and dimer caveat,1-89
+TAF9,Q16594,Nterminal,1,140,p53 9-25 with overlapping motif,https://pmc.ncbi.nlm.nih.gov/articles/PMC24728/,Published binding construct not exact minimal domain,11-110
+TFB1,P32776,PH,1,115,TAD2; yeast protein with human p53,https://www.rcsb.org/structure/2GS0,2GS0 DBREF canonical mapping,543-639
+p300,Q09472,TAZ2,1723,1812,Weak p53 15-29 binding; TAD1 complex,https://pmc.ncbi.nlm.nih.gov/articles/PMC1855428/,2K8F DBREF canonical mapping,missing
+p300,Q09472,TAZ1,331,417,Weak p53 15-29 binding,https://pmc.ncbi.nlm.nih.gov/articles/PMC1855428/,UniProt annotated core; pilot boundary,missing
+p300,Q09472,KIX,566,645,Weak p53 15-29 binding,https://pmc.ncbi.nlm.nih.gov/articles/PMC1855428/,UniProt annotated core; pilot boundary,missing
+p300,Q09472,NCBD,2050,2096,Very weak p53 15-29 binding,https://pmc.ncbi.nlm.nih.gov/articles/PMC1855428/,Published domain architecture; pilot boundary,missing
+CBP,Q92793,TAZ2,1763,1854,Overlapping TAD1 tested with mouse CBP domain,https://pmc.ncbi.nlm.nih.gov/articles/PMC2672497/,Mouse 1764-1855 mapped to human canonical sequence,missing
+CBP,Q92793,TAZ1,341,440,Overlapping AD1 weak interaction with mouse CBP domain,https://pmc.ncbi.nlm.nih.gov/articles/PMC2672497/,Mouse 340-439 mapped to human canonical sequence,missing
+CBP,Q92793,KIX,587,673,Isolated AD1 weak binding to CBP KIX,https://pubs.acs.org/doi/abs/10.1021/bi802055v,Mouse 586-672 mapped to human canonical sequence,missing
+CBP,Q92793,NCBD,2058,2116,AD1 and AD2 bind NCBD; isolated AD1 weak,https://pmc.ncbi.nlm.nih.gov/articles/PMC2672497/,Human construct 2058-2116; mouse 2059-2117 mapped,missing
