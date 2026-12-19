@@ -1,0 +1,38 @@
+name: BrainProt Phase 2 pilot
+on:
+  push:
+    branches: [domain-aware-preprocessing]
+    paths:
+      - 'brainprot_domain_review/phase2_pilot/**'
+      - '.github/workflows/brainprot-phase2-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  masif-pilot:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            brainprot_domain_review
+            02_phase2_3_surface_and_search/Pipeline.py
+            02_phase2_3_surface_and_search/phase2_3_export_trimmed/reference/1YCR_real.pdb
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install host dependencies
+        run: python -m pip install numpy==1.26.4 scipy requests python-dotenv
+      - name: Generate MaSIF surfaces, patches and descriptors
+        run: python brainprot_domain_review/phase2_pilot/run_pilot.py --out phase2_pilot_run --descriptors
+      - name: Save pilot outputs and logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: brainprot-phase2-pilot
+          path: phase2_pilot_run/
+          if-no-files-found: warn
+          retention-days: 14

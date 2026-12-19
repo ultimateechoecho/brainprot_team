@@ -1,0 +1,29 @@
+{
+  "cutoff_angstrom": 4.5,
+  "mdm2_contact_residues": [
+    25,
+    26,
+    50,
+    51,
+    54,
+    57,
+    58,
+    61,
+    62,
+    67,
+    70,
+    71,
+    72,
+    73,
+    75,
+    91,
+    93,
+    94,
+    96,
+    99,
+    100,
+    104
+  ],
+  "native_atom_pair_count": 253,
+  "note": "Experimental heavy-atom distances; evaluation only"
+}

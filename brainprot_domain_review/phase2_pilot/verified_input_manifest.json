@@ -1,0 +1,41 @@
+[
+  {
+    "id": "1YCRB",
+    "chain": "B",
+    "file": "inputs/1YCRB.pdb",
+    "source": "02_phase2_3_surface_and_search/phase2_3_export_trimmed/reference/1YCR_real.pdb",
+    "source_sha256": "444f7a588e48ae2cecc88ba3f51083170ffd931686a1b6ad4e7c375fa8b34d38",
+    "input_sha256": "88ffedb10bce4a8c240db3d14b5c723f95753ecf1db91da7d6c1f8862f923d6b",
+    "residue_start": 17,
+    "residue_end": 29,
+    "residue_count": 13,
+    "atoms": 113,
+    "sequence": "ETFSDLWKLLPEN"
+  },
+  {
+    "id": "MDM2Crystal",
+    "chain": "A",
+    "file": "inputs/MDM2Crystal.pdb",
+    "source": "02_phase2_3_surface_and_search/phase2_3_export_trimmed/reference/1YCR_real.pdb",
+    "source_sha256": "444f7a588e48ae2cecc88ba3f51083170ffd931686a1b6ad4e7c375fa8b34d38",
+    "input_sha256": "f28b711b87581621dce4901b444da84097701d1bc8b00d1f4d0ec6dc98b7e061",
+    "residue_start": 25,
+    "residue_end": 109,
+    "residue_count": 85,
+    "atoms": 705,
+    "sequence": "ETLVRPKPLLLKLLKSVGAQKDTYTMKEVLFYLGQYIMTKRLYDEKQQHIVYCSNDLLGDLFGVPSFSVKEHRKIYTMIYRNLVV"
+  },
+  {
+    "id": "MDM4Domain",
+    "chain": "A",
+    "file": "inputs/MDM4Domain.pdb",
+    "source": "brainprot_domain_review/domains/MDM4_Nterminal_23-111.pdb",
+    "source_sha256": "570c2c7eda8f0050bdfc6bdb311f4f89a0efe843532f9568c9276c5059ccca9b",
+    "input_sha256": "2937850ff44ca88fafda396589ea34ea3628e8285a757c35ca528630d0b6d4a7",
+    "residue_start": 23,
+    "residue_end": 111,
+    "residue_count": 89,
+    "atoms": 710,
+    "sequence": "QINQVRPKLPLLKILHAAGAQGEMFTVKEVMHYLGQYIMVKQLYDQQEQHMVYCGGDLLGELLGRQSFSVKDPSPLYDMLRKNLVTLAT"
+  }
+]
